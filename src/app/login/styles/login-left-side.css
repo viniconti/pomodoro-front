@@ -180,3 +180,67 @@
 .password-label {
   color: var(--color11);
 }
+
+/* RESPONSIVO */
+
+@media (max-width: 900px) {
+  .left-side-container {
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    padding: 48px 20px;
+  }
+
+  .h1-left-side {
+    font-size: 28px;
+  }
+
+  .h3-left-side {
+    margin-bottom: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .left-side-container {
+    padding: 40px 18px;
+  }
+
+  .logo-wrapper {
+    margin-bottom: 24px;
+  }
+
+  .logo-wrapper img {
+    width: 120px;
+    height: auto;
+  }
+
+  .h1-left-side {
+    font-size: 24px;
+  }
+
+  .h3-left-side {
+    font-size: 14px;
+    margin-bottom: 24px;
+  }
+
+  .inputs-container {
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .input-email,
+  .input-password {
+    padding: 12px 14px;
+  }
+
+  .remember-row {
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  .register-row {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
