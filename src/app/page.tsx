@@ -29,6 +29,7 @@ function vencimentoEm(minutos: number) {
 
 export default function Home() {
   const [modo, setModo] = useState("pomodoro");
+  const [focusMinutes, setFocusMinutes] = useState(CICLO_PADRAO_MINUTOS);
   const [statsVersion, setStatsVersion] = useState(0);
   const { isLoggedIn, isLoading, signOut } = useAuth();
   const router = useRouter();
@@ -96,6 +97,22 @@ export default function Home() {
       restart(vencimentoEm(minutos), false);
     }
   }, [restart]);
+
+  const configurarFoco = useCallback(
+    (minutos: number) => {
+      const valor = Math.min(180, Math.max(1, Math.round(minutos)));
+
+      setFocusMinutes(valor);
+      minutosRef.current = valor;
+
+      if (modoRef.current === "pomodoro") {
+        cicloIniciadoRef.current = false;
+        cicloRegistradoRef.current = false;
+        restart(vencimentoEm(valor), false);
+      }
+    },
+    [restart],
+  );
 
   useEffect(() => {
     onExpireRef.current = registrarCiclo;
@@ -166,9 +183,11 @@ export default function Home() {
         modo={modo}
         minutes={minutes}
         seconds={seconds}
-        trocarModo={trocarModo}
         isRunning={isRunning}
+        focusMinutes={focusMinutes}
+        trocarModo={trocarModo}
         alternarTimer={alternarTimer}
+        onConfigurarFoco={configurarFoco}
       />
 
       <Report refreshKey={statsVersion} />
