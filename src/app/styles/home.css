@@ -151,18 +151,6 @@
   font-size: 24px;
 }
 
-.config-timer-home {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-  cursor: pointer;
-}
-.config-timer-home h3 {
-  font-weight: 300;
-  font-size: 22px;
-}
-
 .timer-config-home {
   display: flex;
   justify-content: center;

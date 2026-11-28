@@ -1,4 +1,4 @@
-import { AlarmClockCheck, Settings2 } from "lucide-react";
+import { AlarmClockCheck } from "lucide-react";
 import { FaPause, FaPlay } from "react-icons/fa";
 
 interface FocusProps {
@@ -65,12 +65,6 @@ export default function Focus({
           {isRunning ? <FaPause size={24} /> : <FaPlay size={24} />}
           <h3>{isRunning ? "Pausar" : "Iniciar"}</h3>
         </button>
-
-        <div 
-        className="config-timer-home">
-          <Settings2 size={41} strokeWidth={1} />
-          <h3>Configurar ciclo</h3>
-        </div>
       </div>
     </section>
   );
