@@ -97,42 +97,6 @@
 
 @media (max-width: 900px) {
     .right-side-container {
-        width: 100%;
-        height: auto;
-        min-width: 0;
-        min-height: 420px;
-        padding: 50px 25px;
-    }
-
-    .right-box {
-        gap: 42px;
-    }
-
-    .button-right-box {
-        width: 100%;
-        max-width: 420px;
-    }
-}
-
-@media (max-width: 480px) {
-    .right-side-container {
-        padding: 40px 18px;
-    }
-
-    .h1-right-box {
-        font-size: 23px;
-    }
-
-    .h3-right-box {
-        font-size: 15px;
-    }
-
-    .button-right-box {
-        height: 46px;
-        font-size: 14px;
-    }
-
-    .button-right-box strong {
-        font-size: 15px;
+        display: none;
     }
 }

@@ -89,60 +89,6 @@ a {
 
 @media (max-width: 900px) {
   .right-side-container {
-    width: 100%;
-    min-width: 0;
-    height: auto;
-    min-height: 420px;
-    padding: 48px 20px;
-  }
-
-  .right-box {
-    gap: 40px;
-    padding: 0;
-  }
-
-  .top-right-box {
-    gap: 24px;
-  }
-
-  .h1-right-box {
-    font-size: 28px;
-  }
-
-  .h3-right-box {
-    font-size: 18px;
-    max-width: 100%;
-  }
-
-  .button-right-box {
-    width: 100%;
-    max-width: 420px;
-    height: 50px;
-  }
-}
-
-@media (max-width: 480px) {
-  .right-side-container {
-    min-height: 0;
-    padding: 40px 18px;
-  }
-
-  .right-box {
-    gap: 28px;
-  }
-
-  .h1-right-box {
-    font-size: 22px;
-  }
-
-  .h3-right-box {
-    font-size: 15px;
-    line-height: 1.5;
-  }
-
-  .button-right-box {
-    max-width: 100%;
-    height: 46px;
-    font-size: 16px;
+    display: none;
   }
 }

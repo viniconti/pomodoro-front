@@ -196,7 +196,7 @@ body {
   .left-side-container {
     width: 100%;
     height: auto;
-    min-height: auto;
+    min-height: 100vh;
     padding: 50px 25px;
   }
 
